@@ -357,6 +357,13 @@ const poweredByZodProjects: ZodResource[] = [
     description: "MongoDB with a Zod schema as the single source of truth: it validates every write, types every query and defines what each endpoint accepts.",
     slug: "tserdeiro/mongozod",
   },
+  {
+    name: "@paymos/zod",
+    url: "https://paymos.io/docs/server-sdks",
+    description:
+      "Zod v4 runtime schemas and Web Crypto webhook validators for Paymos crypto payment invoices, payment channels, refunds, and withdrawals.",
+    slug: "Paymos-labs/zod-paymos",
+  },
 ];
 
 const zodUtilities: ZodResource[] = [
